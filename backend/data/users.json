@@ -1,0 +1,9 @@
+[
+  {"id":"1","name":"Super Admin","email":"admin@medisetu.bd","password":"admin123","role":"admin","licenseNo":"ADMIN-BD-001","ownerId":"NID-1990001","status":"Verified","subscription":"Active"},
+  {"id":"2","name":"Lazz Pharma (Dhanmondi)","email":"lazz@medisetu.bd","password":"1234","role":"pharmacy","licenseNo":"DGDA-DHK-4421","ownerId":"NID-1985123","status":"Verified","subscription":"Subscribed (1,500 BDT/mo)"},
+  {"id":"3","name":"Square Pharmaceuticals PLC","email":"square@medisetu.bd","password":"1234","role":"company","licenseNo":"MFG-LIC-009","ownerId":"TIN-8829102","status":"Verified","subscription":"2% Commission Plan"},
+  {"id":"4","name":"Popular Diagnostic & Hospital","email":"popular@medisetu.bd","password":"1234","role":"hospital","licenseNo":"DGHS-HSP-771","ownerId":"DIR-992011","status":"Verified","subscription":"Subscribed (3,000 BDT/mo)"},
+  {"id":"1797089467234","name":"Joy","email":"joymondol753@gmail.com","password":"1234567890","role":"customer","licenseNo":"N/A","ownerId":"N/A","status":"Verified","subscription":"Free Patient Access"},
+  {"id":"1797093464706","name":"SA","email":"tester@gmail.com","password":"tester075","role":"tester","licenseNo":"QA-TESTER","ownerId":"N/A","status":"Verified","subscription":"Subscription Pending"},
+  {"id":"1797093604050","name":"SA","email":"tester1@gmail.com","password":"tester075","role":"customer","licenseNo":"N/A","ownerId":"N/A","status":"Verified","subscription":"Free Patient Access"}
+]

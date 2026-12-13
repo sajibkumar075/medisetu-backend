@@ -1,0 +1,7 @@
+[
+  {"id":"101","name":"Dr. Mahbubur Rahman","specialty":"Cardiology (FCPS)","hospital":"Popular Hospital, Dhanmondi","lat":"23.7461","lng":"90.3742","phone":"+880 1711-223344","chamberTime":"2026-12-13T19:35:02.1903912","maxPatients":"10","availableSeats":"8"},
+  {"id":"102","name":"Prof. Dr. Sharmin Akter","specialty":"Gynecology & Obstetrics","hospital":"Square Hospital, Panthapath","lat":"23.7529","lng":"90.3816","phone":"+880 1711-556677","chamberTime":"2026-12-13T19:35:02.1903912","maxPatients":"15","availableSeats":"15"},
+  {"id":"103","name":"Dr. Tanvir Ahmed","specialty":"Medicine & Dengue Specialist","hospital":"Uttara Crescent Hospital","lat":"23.8759","lng":"90.3795","phone":"+880 1711-889900","chamberTime":"2026-12-12T23:35:02.1933911","maxPatients":"12","availableSeats":"5"},
+  {"id":"1797089645489","name":"Sajib Kumar (BMDC: A-25215)","specialty":"Medicine & Cardiology (FCPS) • Room 402, 4th Floor • 06:00 PM - 09:30 PM (Sat, Mon, Wed)","hospital":"Popular Diagnostic & Hospital, Dhanmondi","lat":"23.7461","lng":"90.3742","phone":"+880 1711-223344","chamberTime":"2026-12-13T18:00:00","maxPatients":"100","availableSeats":"100"},
+  {"id":"1797091296071","name":"Dr. New Specialist","specialty":"General Medicine","hospital":"MediSetu Partner Hospital","lat":"23.7465","lng":"90.3760","phone":"+880 1700-000000","chamberTime":"2026-12-13T22:01:36.071921","maxPatients":"10","availableSeats":"10"}
+]
